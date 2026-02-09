@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Act4ArregloBidiC/Act4ArregloBidiC.vcxproj" />
+</Solution>
